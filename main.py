@@ -25,7 +25,6 @@ def main():
         plato = dish_fetch(opcion)
         print(f"\nPlato tipico: {plato['id']}")
         print(f"Nombre: {plato['name']}")
-        print(f"Proveniente del departamendo de: {plato['department']['name1']}")
         print(f"Descripcion: {plato['description']}")
         
   except ValueError:
