@@ -23,9 +23,9 @@ def main():
   try:
         opcion = int(input("Ingresa el número del plato que deseas consultar (1 - 68): "))
         plato = dish_fetch(opcion)
-        print(plato)
         print(f"\nPlato tipico: {plato['id']}")
         print(f"Nombre: {plato['name']}")
+        print(f"Proveniente del departamendo de: {plato['department']['name1']}")
         print(f"Descripcion: {plato['description']}")
         
   except ValueError:
